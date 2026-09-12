@@ -222,13 +222,11 @@ impl EightyEight {
 
 #[component]
 fn Footer() -> impl IntoView {
-    const QUOTES: [&str; 6] = [
-        "Accept everything just the way it is",
+    const QUOTES: [&str; 4] = [
         "ts so chopped",
-        "I'm employed bro 🫰",
         "i aint got none",
         "Thankfully I'm immortal as I've never died before",
-        "And when Jossey28 saw the breadth of his domain, he wept, for there were no more worlds left to conquer.",
+        "If you didn't exist we'd have to invent you",
     ];
 
     let mut rng = rand::rng();
